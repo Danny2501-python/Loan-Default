@@ -1,6 +1,9 @@
 # Loan Default Prediction
 
-![3D illustration of credit risk scoring and a bank vault](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="3D illustration of credit risk scoring and a bank vault">
+</picture>
 
 A Python notebook exploring how borrower and loan characteristics relate to default risk. It compares logistic regression, tree-based models and other classifiers using measures such as ROC AUC and Brier score.
 
